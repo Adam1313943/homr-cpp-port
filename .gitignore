@@ -1,0 +1,15 @@
+# Local-only material (not published)
+_excluded/
+
+# Build output
+build*/
+
+# Dependencies, models and reference outputs are not part of this repository
+deps/
+models/
+models_v1/
+golden/
+golden_v1/
+*.onnx
+
+.DS_Store
